@@ -6,7 +6,6 @@ import tempfile
 from dataclasses import asdict
 from pathlib import Path
 
-import altair as alt
 import streamlit as st
 
 ROOT_DIR = Path(__file__).resolve().parent
@@ -99,55 +98,6 @@ if reports:
     col2.metric("Class Average", f"{summary.class_average:.2f}%")
     col3.metric("Pass Rate", f"{summary.pass_rate:.2f}%")
     col4.metric("Top Performer", summary.top_performer or "N/A")
-
-    if summary.grade_distribution:
-        st.subheader("Grade Distribution")
-        dist_rows = [
-            {"Grade": grade, "Students": count}
-            for grade, count in summary.grade_distribution.items()
-        ]
-        max_students = max(r["Students"] for r in dist_rows)
-
-        bars = (
-            alt.Chart(alt.Data(values=dist_rows))
-            .mark_bar(cornerRadiusTopLeft=4, cornerRadiusTopRight=4, color="#4DA3FF")
-            .encode(
-                x=alt.X(
-                    "Grade:N",
-                    sort=["A", "B", "C", "D", "F"],
-                    axis=alt.Axis(labelAngle=0, title="Grade"),
-                ),
-                y=alt.Y(
-                    "Students:Q",
-                    scale=alt.Scale(domain=[0, max_students + 1]),
-                    axis=alt.Axis(tickMinStep=1, format="d", title="Students"),
-                ),
-                tooltip=["Grade:N", "Students:Q"],
-            )
-        )
-
-        labels = (
-            alt.Chart(alt.Data(values=dist_rows))
-            .mark_text(dy=-10, color="#E6EDF3", fontSize=13, fontWeight="bold")
-            .encode(
-                x=alt.X("Grade:N", sort=["A", "B", "C", "D", "F"]),
-                y=alt.Y("Students:Q"),
-                text="Students:Q",
-            )
-        )
-
-        chart = (
-            (bars + labels)
-            .properties(height=280)
-            .configure(background="transparent")
-            .configure_view(strokeOpacity=0, fill="transparent")
-        )
-
-        st.altair_chart(chart, use_container_width=True)
-        st.caption(
-            "Counts: "
-            + ", ".join(f"{r['Grade']}: {r['Students']}" for r in dist_rows)
-        )
 
     st.subheader("Individual Student Reports")
     table_data = [
