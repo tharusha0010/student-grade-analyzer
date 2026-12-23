@@ -1,0 +1,61 @@
+student_id,name,subject,score,weight
+S001,Kasun Perera,Mathematics,88,1.0
+S001,Kasun Perera,Python,94,1.5
+S001,Kasun Perera,Data Structures,90,1.5
+S001,Kasun Perera,Statistics,86,1.0
+S002,Nethmi Silva,Mathematics,76,1.0
+S002,Nethmi Silva,Python,82,1.5
+S002,Nethmi Silva,Data Structures,74,1.5
+S002,Nethmi Silva,Statistics,79,1.0
+S003,Dinuka Jayawardena,Mathematics,64,1.0
+S003,Dinuka Jayawardena,Python,70,1.5
+S003,Dinuka Jayawardena,Data Structures,62,1.5
+S003,Dinuka Jayawardena,Statistics,68,1.0
+S004,Tharushi Fernando,Mathematics,55,1.0
+S004,Tharushi Fernando,Python,58,1.5
+S004,Tharushi Fernando,Data Structures,52,1.5
+S004,Tharushi Fernando,Statistics,60,1.0
+S005,Ravindu Wijesinghe,Mathematics,40,1.0
+S005,Ravindu Wijesinghe,Python,45,1.5
+S005,Ravindu Wijesinghe,Data Structures,38,1.5
+S005,Ravindu Wijesinghe,Statistics,44,1.0
+S006,Kavindi Rathnayake,Mathematics,92,1.0
+S006,Kavindi Rathnayake,Python,95,1.5
+S006,Kavindi Rathnayake,Data Structures,91,1.5
+S006,Kavindi Rathnayake,Statistics,89,1.0
+S007,Sachithra Bandara,Mathematics,72,1.0
+S007,Sachithra Bandara,Python,69,1.5
+S007,Sachithra Bandara,Data Structures,75,1.5
+S007,Sachithra Bandara,Statistics,71,1.0
+S008,Amaya Gunasekara,Mathematics,61,1.0
+S008,Amaya Gunasekara,Python,65,1.5
+S008,Amaya Gunasekara,Data Structures,60,1.5
+S008,Amaya Gunasekara,Statistics,63,1.0
+S009,Dilshan Mendis,Mathematics,50,1.0
+S009,Dilshan Mendis,Python,54,1.5
+S009,Dilshan Mendis,Data Structures,49,1.5
+S009,Dilshan Mendis,Statistics,53,1.0
+S010,Hasini Karunarathna,Mathematics,35,1.0
+S010,Hasini Karunarathna,Python,30,1.5
+S010,Hasini Karunarathna,Data Structures,42,1.5
+S010,Hasini Karunarathna,Statistics,38,1.0
+S011,Malith Senanayake,Mathematics,82,1.0
+S011,Malith Senanayake,Python,85,1.5
+S011,Malith Senanayake,Data Structures,80,1.5
+S011,Malith Senanayake,Statistics,84,1.0
+S012,Sanduni Wickramasinghe,Mathematics,70,1.0
+S012,Sanduni Wickramasinghe,Python,73,1.5
+S012,Sanduni Wickramasinghe,Data Structures,71,1.5
+S012,Sanduni Wickramasinghe,Statistics,69,1.0
+S013,Chamara Rajapaksha,Mathematics,63,1.0
+S013,Chamara Rajapaksha,Python,59,1.5
+S013,Chamara Rajapaksha,Data Structures,66,1.5
+S013,Chamara Rajapaksha,Statistics,62,1.0
+S014,Ishara Jayasinghe,Mathematics,52,1.0
+S014,Ishara Jayasinghe,Python,56,1.5
+S014,Ishara Jayasinghe,Data Structures,51,1.5
+S014,Ishara Jayasinghe,Statistics,55,1.0
+S015,Nadeesha Premaratne,Mathematics,44,1.0
+S015,Nadeesha Premaratne,Python,39,1.5
+S015,Nadeesha Premaratne,Data Structures,46,1.5
+S015,Nadeesha Premaratne,Statistics,41,1.0
