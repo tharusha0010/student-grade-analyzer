@@ -1,0 +1,7 @@
+student_id,name,subject,score,weight
+S001,Kasun Perera,Mathematics,85,1.0
+S001,Kasun Perera,Python,92,1.5
+S002,Nethmi Silva,Mathematics,68,1.0
+S002,Nethmi Silva,Python,74,1.5
+S003,Dinuka Jayawardena,Mathematics,42,1.0
+S003,Dinuka Jayawardena,Python,48,1.5
